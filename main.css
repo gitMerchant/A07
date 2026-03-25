@@ -1,0 +1,102 @@
+/* CSS Variables */
+:root {
+  --accent-color: #7a3b2e;
+}
+
+/* Step 3: Reset selector - all margins/padding to zero, box-sizing to border-box */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Step 5: Default top and bottom padding of .5em for headings, paragraphs, and unordered lists */
+h1, h2, h3, h4, h5, h6, p, ul {
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+}
+
+/* Step 6: Default left margin of 2em for unordered lists */
+ul {
+  margin-left: 2em;
+}
+
+/* Step 8: Center the body, set width 80%, margin auto, 2px solid border using accent color */
+body {
+  width: 80%;
+  margin: auto;
+  border: 2px solid var(--accent-color);
+  font-family: Georgia, serif;
+  font-size: 1em;
+}
+
+/* ── Header ── */
+header {
+  /* Step 9: Bottom border same as body border */
+  border-bottom: 2px solid var(--accent-color);
+  /* Step 16: Linear gradient background */
+  background: linear-gradient(30deg, #f6bb73 0%, white 30%, white 65%, #f6bb73 100%);
+}
+
+/* Step 12: Remove text-indent for h2/h3 inside header; set img margins; adjust padding */
+header img {
+  margin: 0.75em 1em;
+  float: left;
+}
+
+header h2 {
+  padding-bottom: 0;
+}
+
+header h3 {
+  padding-bottom: 1em;
+}
+
+/* Clear float after header */
+header::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* ── Main ── */
+main {
+  /* Step 13: 1em padding right, left, and bottom */
+  padding-right: 1em;
+  padding-left: 1em;
+  padding-bottom: 1em;
+}
+
+/* Step 10: Top and bottom borders on h1 inside main */
+main h1 {
+  border-top: 2px solid var(--accent-color);
+  border-bottom: 2px solid var(--accent-color);
+}
+
+/* Step 15: Italicize blockquote and indent with padding */
+blockquote {
+  font-style: italic;
+  padding: 0.5em 2em;
+}
+
+/* Step 17: 4px double border with rounded corners on speaker images in main */
+main img {
+  border: 4px double var(--accent-color);
+  border-radius: 6px;
+  display: block;
+  margin-bottom: 0.5em;
+}
+
+/* ── Footer ── */
+/* Step 11: Footer background same color as borders, paragraph text white */
+footer {
+  background-color: var(--accent-color);
+}
+
+footer p {
+  /* Step 14: Top and bottom padding of 1em */
+  padding-top: 1em;
+  padding-bottom: 1em;
+  color: white;
+  text-align: center;
+}
